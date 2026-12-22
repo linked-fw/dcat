@@ -65,7 +65,7 @@
     }
   },
   "dependencies": {
-    "@_linked/core": "^3.0.0",
+    "@_linked/core": "^5.0.0",
     "@_linked/dcmi": "^2.0.0"
   },
   "devDependencies": {
